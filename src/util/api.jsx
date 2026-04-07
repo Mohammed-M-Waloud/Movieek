@@ -19,9 +19,9 @@ export const fetchUpcomingMovies = async () => {
   return res.data.results;
 };
 
-// for src/pages/MovieDetails.jsx
-export const fetchMovieDetails = async (movieId) => {
-  const res = await tmdb.get(`/movie/${movieId}`);
+// for src/pages/MediaDetails.jsx
+export const fetchMediaDetails = async (mediaId, mediaType) => {
+  const res = await tmdb.get(`/${mediaType}/${mediaId}`);
   return res.data;
 };
 

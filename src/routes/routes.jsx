@@ -3,7 +3,7 @@ import Home from "../pages/Home";
 import Actors from "../pages/Actors";
 import Movies from "../pages/Movies";
 import TVShowes from "../pages/TVShowes";
-import MovieDetails from "../pages/MovieDetails";
+import MediaDetails from "../pages/MediaDetails";
 import ActorDetails from "../pages/ActorDetails";
 import Search from "../pages/Search";
 import Genres from "../pages/genres";
@@ -29,8 +29,8 @@ const routes = [
         element: <TVShowes />,
       },
       {
-        path: "MovieDetails/:movieId",
-        element: <MovieDetails />,
+        path: "MediaDetails/:mediaType/:mediaId",
+        element: <MediaDetails />,
       },
       {
         path: "ActorDetails/:actorId",
